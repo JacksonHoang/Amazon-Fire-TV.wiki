@@ -21,14 +21,16 @@ This is the Wiki for an Amazon Fire TV app made for streaming "It's Supernatural
 * Integrated Development Environment (IDE): Android Studio
 * Amazon Developer Console for publishing.
 * Live Test devices: * Amazon Fire TV and Amazon Fire TV Stick
+* Used BitBucket to store and maintain code with guidelines.
+  * Used Git BASH commands
 
 **Summary:**
 * Communicated with Product Owner to create requirements to develop project.
   * Had the ideal setting for developing applications from beginning to end, the continuous contact
 with our Product Owner.
 * Documented daily scrum meetings for organized development workflow.
-* Researched many things such as code for each part of the project, Amazon Alexa Skills, AWS Lambda Functions, and publishing on Amazon Developer Console.
-* Conducted tests of Android project app on Amazon Fire HD and Kindle.
+* Researched: code for each part of the project, android debugging bridge (ADB), and publishing on Amazon Developer Console.
+* Conducted tests of Android project app on Amazon Fire TV and Fire TV Stick.
 * **ISN App version approved and published on 7/8/2017.**
 * **AFH App was approved and published on 11/8/2017.**
   * Gathered all documents and information for submission. This includes: license/rights, testing
