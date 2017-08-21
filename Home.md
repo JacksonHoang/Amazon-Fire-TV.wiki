@@ -1,0 +1,42 @@
+# Welcome to the Amazon-Fire-TV wiki! #
+
+This is the Wiki for an Amazon Fire TV app made for streaming "It's Supernatural! Network" (ISN) and "Atmosphere for Healing" (AFH) video content. No code will be displayed, but some minor snippets in pictures in google docs.
+
+## Google Doc: <a href="https://drive.google.com/open?id=0B0j8oK1KpNmSdFgxR3dJbVRYSEU">Link to the documentation.</a> ##
+### Documentation Topics: ###
+* Scope of Project
+* Idea Proposal
+* Reflection
+
+
+## Purpose ##
+**This enables new ways via Amazon Fire TV for the company ISN and AFH to distribute their content to the worldwide audience. Product Owner’s Idea:**
+* Amazon Fire TV and Amazon Fire TV Stick
+
+**Main Functional Requirements:**
+* Function on * Amazon Fire TV and Amazon Fire TV Stick
+* Operate by a HTTP Live Stream (HLS) with Ooyala SDK
+
+**Technology Used:**
+* Integrated Development Environment (IDE): Android Studio
+* Amazon Developer Console for publishing.
+* Live Test devices: * Amazon Fire TV and Amazon Fire TV Stick
+
+**Summary:**
+* Communicated with Product Owner to create requirements to develop project.
+  * Had the ideal setting for developing applications from beginning to end, the continuous contact
+with our Product Owner.
+* Documented daily scrum meetings for organized development workflow.
+* Researched many things such as code for each part of the project, Amazon Alexa Skills, AWS Lambda Functions, and publishing on Amazon Developer Console.
+* Conducted tests of Android project app on Amazon Fire HD and Kindle.
+* **ISN App version approved and published on 7/8/2017.**
+* **AFH App was approved and published on 11/8/2017.**
+  * Gathered all documents and information for submission. This includes: license/rights, testing
+instructions, images and icons, descriptions, etc.
+* **The Published Apps:**
+  * <a href="https://www.amazon.com/gp/product/B074PWL4D1">AFH App</a>
+  * <a href="https://www.amazon.com/gp/product/B00MGWTDTE">ISN App<a/>
+
+
+
+
