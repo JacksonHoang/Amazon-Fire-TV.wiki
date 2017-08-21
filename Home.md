@@ -26,10 +26,11 @@ This is the Wiki for an Amazon Fire TV app made for streaming "It's Supernatural
 * Android Debugging Bridge
 
 **Summary:**
+* Refactored and Updated ISN Fire TV app with latest 2017 version of Ooyala SDK. 
+* Reused ISN Fire TV app's project by changing code to create AFH Fire TV app.
 * Communicated with Product Owner to create requirements to develop project.
   * Had the ideal setting for developing applications from beginning to end, the continuous contact
 with our Product Owner.
-* Documented daily scrum meetings for organized development workflow.
 * Researched: code for each part of the project, android debugging bridge (ADB), and publishing on Amazon Developer Console.
 * Conducted tests of Android project app on Amazon Fire TV and Fire TV Stick.
 * **ISN App version approved and published on 6/8/2017.**
