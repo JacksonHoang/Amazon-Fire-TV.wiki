@@ -23,6 +23,7 @@ This is the Wiki for an Amazon Fire TV app made for streaming "It's Supernatural
 * Live Test devices: * Amazon Fire TV and Amazon Fire TV Stick
 * Used BitBucket to store and maintain code with guidelines.
   * Used Git BASH commands
+* Android Debugging Bridge
 
 **Summary:**
 * Communicated with Product Owner to create requirements to develop project.
@@ -31,13 +32,13 @@ with our Product Owner.
 * Documented daily scrum meetings for organized development workflow.
 * Researched: code for each part of the project, android debugging bridge (ADB), and publishing on Amazon Developer Console.
 * Conducted tests of Android project app on Amazon Fire TV and Fire TV Stick.
-* **ISN App version approved and published on 7/8/2017.**
-* **AFH App was approved and published on 11/8/2017.**
+* **ISN App version approved and published on 6/8/2017.**
+* **AFH App was approved and published on 10/8/2017.**
   * Gathered all documents and information for submission. This includes: license/rights, testing
 instructions, images and icons, descriptions, etc.
 * **The Published Apps:**
-  * <a href="https://www.amazon.com/gp/product/B074PWL4D1">AFH App</a>
-  * <a href="https://www.amazon.com/gp/product/B00MGWTDTE">ISN App<a/>
+  * <a href="https://www.amazon.com/gp/product/B00RC6DK2A">AFH App</a>
+  * <a href="https://www.amazon.com/gp/product/B00MU37F1W">ISN App<a/>
 
 
 
