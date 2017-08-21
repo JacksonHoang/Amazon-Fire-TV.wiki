@@ -18,11 +18,11 @@ This is the Wiki for an Amazon Fire TV app made for streaming "It's Supernatural
 * Operate by a HTTP Live Stream (HLS) with Ooyala SDK
 
 **Technology Used:**
-* Integrated Development Environment (IDE): Android Studio
+* Android Studio (IDE)
 * Amazon Developer Console for publishing.
 * Live Test devices: * Amazon Fire TV and Amazon Fire TV Stick
-* Used BitBucket to store and maintain code with guidelines.
-  * Used Git BASH commands
+* BitBucket to store and maintain code with guidelines.
+  * Git BASH commands
 * Android Debugging Bridge
 
 **Summary:**
